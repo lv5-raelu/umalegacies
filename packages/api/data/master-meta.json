@@ -1,13 +1,13 @@
 {
   "generatedBy": "packages/api/scripts/build-master-extract.mjs -- do not edit by hand",
   "source": {
-    "sha256": "27745b9cfcde9dbecd9aacebc897197ac38ed1839575851ba3fecbd722d0a6d9",
-    "extracted": "2026-11-20"
+    "sha256": "6301580557455f070e10c334e869fba8502b90ca705ea6b04b423e4aecfeea15",
+    "extracted": "2026-11-26"
   },
   "game": {
     "appVersion": "1.35.5",
-    "resourceVersion": "10008790",
-    "cdnName": "6WMPAV36XG6ALLD55YQBQRACPLMQF4H3"
+    "resourceVersion": "10008795",
+    "cdnName": "HS4FA2QDTNFBAEFVHHATVHDDLDG6SPFE"
   },
   "counts": {
     "cards": 118,
