@@ -9,8 +9,8 @@
 --   npm run build:fixtures --workspace @umalegacies/api
 --   npm test
 --
--- source master.mdb sha256: 730992e1dd656e4e220f5ea08fe9774fbd6a6dbec1006c39e7b02bbd02710f9d
--- extracted: 2026-12-02
+-- source master.mdb sha256: 1ebfbaf32f4886ef4beb4b6b52527e43ff8db70f21bbddefc9f1c0c33e98f3a6
+-- extracted: 2026-12-03
 -- rows: succession_relation: 1,616, succession_relation_member: 3,343, succession_relation_rank: 3, single_mode_wins_saddle: 181, card_data: 120, single_mode_rank: 98, succession_factor: 1,245, chara_data: 104, text_data: 1,775, succession_factor_effect: 386, skill_data: 1,007, card_rarity_data: 118
 
 -- succession_relation
